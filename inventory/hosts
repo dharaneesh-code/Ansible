@@ -1,0 +1,8 @@
+[webservers]
+ec2-1 ansible_host=54.160.170.4
+ec2-2 ansible_host=13.221.18.232
+
+[webservers:vars]
+ansible_user=ubuntu
+ansible_ssh_private_key_file=~/.ssh/ansible.pem
+ansible_python_interpreter=/usr/bin/python3
